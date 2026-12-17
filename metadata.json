@@ -1,0 +1,6 @@
+{
+  "name": "BAGUNÇA DO ALMOXARIFADO WORD",
+  "description": "Jogo 3D cinematográfico em terceira pessoa ambientado em um almoxarifado industrial brasileiro — BY NexTechnologic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
